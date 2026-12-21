@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="banner.png" alt="Repbook app screens" width="100%">
-</p>
+<img width="1600" height="720" alt="banner" src="https://github.com/user-attachments/assets/8fda39b5-c76b-49bd-b10f-43e976eab32d" />
+
 
 <h1 align="center">🏋️ Repbook</h1>
 
