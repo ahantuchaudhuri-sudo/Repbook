@@ -1,4 +1,4 @@
-<img width="1600" height="720" alt="banner" src="https://github.com/user-attachments/assets/8fda39b5-c76b-49bd-b10f-43e976eab32d" />
+<img width="2130" height="934" alt="repbook-test" src="https://github.com/user-attachments/assets/fbc168c3-f545-42eb-9555-547a5cefa14c" />
 
 
 <h1 align="center">🏋️ Repbook</h1>
