@@ -20,7 +20,7 @@ export function Progress() {
         <Card key={ex} onPress={() => { animate(); setOpen(open === date + ex ? null : date + ex); }}>
           <Text style={s.title}>{ex}</Text>
           <Text style={s.mute}>
-            {open !== date + ex ? `${rows.length} sets` : rows.map((x, i) => `Set ${i + 1}: ${ex === 'Cardio' ? x.reps + ' min' : `${x.reps} × ${x.weight} kg`}`).join('\n')}
+            {open !== date + ex ? `${rows.length} set${rows.length === 1 ? '' : 's'}` : rows.map((x, i) => `Set ${i + 1}: ${ex === 'Cardio' ? x.reps + ' min' : `${x.reps} × ${x.weight} kg`}`).join('\n')}
           </Text>
         </Card>
       ))}

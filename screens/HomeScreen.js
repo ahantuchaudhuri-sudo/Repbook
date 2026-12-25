@@ -22,7 +22,7 @@ export function Home({ start }) {
         <Text style={s.heroBig}>{today.name} day</Text>
       </View>
       <Card><Stat n={streak(days)} label="workout streak" /></Card>
-      <Card><Text style={s.title}>Last workout</Text><Text style={s.mute}>{last ? `${last.date}, ${days[last.date].length} sets` : 'Nothing logged yet'}</Text></Card>
+      <Card><Text style={s.title}>Last workout</Text><Text style={s.mute}>{last ? `${last.date}, ${days[last.date].length} set${days[last.date].length === 1 ? '' : 's'}` : 'Nothing logged yet'}</Text></Card>
       <Card color={today.color}><Text style={s.title}>Today’s focus</Text><Text style={s.mute}>{today.tip}</Text></Card>
       <Text style={s.head}>This week</Text>
       <View style={s.row}>
